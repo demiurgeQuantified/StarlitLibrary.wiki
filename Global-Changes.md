@@ -1,6 +1,3 @@
-**Much of the library is not yet documented here. However, almost all public-facing functions and classes are documented in-code.**
-
-## Global changes
 Starlit Library avoids global changes as much as possible to ensure mod compatibility, however in some cases these are necessary. They are documented here:
 
 Java class metatables are modified to allow fields to be accessed with the intuitive `object.field` syntax typical of Lua objects and native objects in other languages.
