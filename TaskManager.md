@@ -8,7 +8,9 @@ Many functions in this module take as argument a function to call and a list of 
 
 ## Functions
 
-**TaskManager.repeatEveryTicks(func, ticks, ...)**
+```lua
+TaskManager.repeatEveryTicks(func: function, ticks: integer, ...: any)
+```
 
 Creates a task to call a function every N ticks, where N is the **ticks** argument. Any trailing arguments are passed to the function when it is called.
 
@@ -16,7 +18,9 @@ Note: it is not guaranteed that each invocation of the function will be exactly 
 
 ---
 
-**TaskManager.delayTicks(func, ticks, ...)**
+```lua
+TaskManager.delayTicks(func: function, ticks: integer, ...: any)
+```
 
 Creates a task to call a function once after N ticks, where N is the ticks argument. Any trailing arguments are passed to the function when it is called.
 
