@@ -1,3 +1,15 @@
+## How to add the library as a dependency.
+
+To add the library as a dependency, add the line ``require=\StarlitLibrary`` to your `mod.info`. The game will make sure that Starlit Library will always be enabled if your mod is, and show a warning to users if they are missing the library.
+> In Build 41, use ``require=StarlitLibrary`` instead.
+
+You will likely want to mark the dependency on your Steam Workshop page too. This will show a pop-up to users installing your mod encouraging them to install the library as well. Unfortunately, the in-game uploader doesn't have a way to do this before uploading.  
+To add a Workshop dependency, navigate to your mod's Workshop page, click 'Add/Remove Required Items' in the owner panel, select the Subscribed Items tab and search for Starlit Library.
+
+<img src="https://github.com/user-attachments/assets/babb88e2-4547-4926-9c91-2bc6237d7ff6" width="500">
+<img src="https://github.com/user-attachments/assets/6dbaa989-a443-4745-a151-d0d0278307f1" width="500">
+
+
 ## Using Modules
 
 Starlit Library's API is developed modularly. This means that to access the API, your Lua file must first `require` the module and place it into a local variable. To require a module, you must call the Lua function `require(path)` with the path to the file where the module is defined. Every module's page on this wiki includes sample code for requiring the module.
