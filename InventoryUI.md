@@ -75,5 +75,5 @@ local function addAppleTooltip(tooltip, layout, item)
 end
 
 --Add the event listener to the event, so that it will be called when the event is triggered.
-InventoryUI.OnFillItemTooltip:addListener(addAppleTooltip)
+InventoryUI.onFillItemTooltip:addListener(addAppleTooltip)
 ```
