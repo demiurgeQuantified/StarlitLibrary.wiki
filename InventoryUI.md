@@ -46,6 +46,16 @@ If **highGood** is true, values above zero will be rendered in the user's good c
 
 If no **labelColour** is passed, the label will use the default colour used by Vanilla tooltips.
 
+---
+
+```lua
+InventoryUI.removeTooltipElement(layout: Layout, label: string) -> item: LayoutItem?
+```
+Removes an existing element from a tooltip layout using the text of its label. The **label** must be the final translated string.  
+The removed item will be returned. If there was no item with that label, nil will be returned instead.
+> It is best practice to use `getText()` for the label to ensure your code works in all game languages.  
+> Most Vanilla tooltip labels add ":" to the end of the translated string - you will need to do that too to catch them.
+
 ## Examples
 A basic example of using the `onFillItemTooltip` event to populate a specific item's tooltip:
 ```lua
