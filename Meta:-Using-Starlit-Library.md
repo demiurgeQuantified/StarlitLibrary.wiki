@@ -1,4 +1,4 @@
-## How to add the library as a dependency.
+## How to add the library as a dependency
 
 To add the library as a dependency, add the line ``require=\StarlitLibrary`` to your `mod.info`. The game will make sure that Starlit Library will always be enabled if your mod is, and show a warning to users if they are missing the library.
 > In Build 41, use ``require=StarlitLibrary`` instead.
@@ -50,6 +50,9 @@ end
 -- register the listener to the event
 InventoryUI.onFillItemTooltip:addListener(myListener)
 ```
+
+## Debug Menu
+The Library has its own debug menu separate from the game's. To open the debug menu, you need to set a keybind for it in your mod options (available only in debug mode). The debug menu contains a list of separate debugging UIs, documented on the pages they are relevant to.
 
 ## Intellisense
 
