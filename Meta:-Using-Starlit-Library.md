@@ -1,3 +1,5 @@
+> [!important]
+> Documentation has moved to the [docs](https://demiurgequantified.github.io/StarlitLibrary/). This wiki will no longer be updated, and may be deleted in the future.
 ## How to add the library as a dependency
 
 To add the library as a dependency, add the line ``require=\StarlitLibrary`` to your `mod.info`. The game will make sure that Starlit Library will always be enabled if your mod is, and show a warning to users if they are missing the library.
