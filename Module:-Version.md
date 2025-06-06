@@ -1,3 +1,5 @@
+> [!important]
+> Documentation has moved to the [docs](https://demiurgequantified.github.io/StarlitLibrary/). This wiki will no longer be updated, and may be deleted in the future.
 ```lua
 local Version = require("Starlit/Version")
 ```
