@@ -1,3 +1,5 @@
+> [!important]
+> Documentation has moved to the [docs](https://demiurgequantified.github.io/StarlitLibrary/). This wiki will no longer be updated, and may be deleted in the future.
 Starlit Library avoids global changes as much as possible to ensure mod compatibility, however in some cases these are necessary. They are documented here:
 
 Java class metatables are modified to allow fields to be accessed with the intuitive `object.field` syntax typical of Lua objects and native objects in other languages.
